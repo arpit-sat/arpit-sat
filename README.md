@@ -23,7 +23,7 @@
 
 ### ⚡ Executive Overview
 
-High-impact **Software Engineer (4+ years)** specializing in building resilient enterprise AI systems and high-scale backend infrastructure. Currently at **Salesforce**, building LLM-powered policy engines and core platform entities serving millions of users. 
+High-impact **Software Engineer (5+ years)** specializing in building resilient enterprise AI systems and high-scale backend infrastructure. Currently at **Salesforce**, building LLM-powered policy engines and core platform entities serving millions of users. 
 
 Proven track record of scaling distributed systems to **20M+ DAU**, reducing production incidents by **35%**, optimizing database latencies by **30%**, and pioneering robust validation/fallback mechanics for non-deterministic AI outputs.
 
