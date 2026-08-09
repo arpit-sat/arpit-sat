@@ -30,4 +30,4 @@ Previously, I've built enterprise backup microservices at **Druva** (1000+ clien
 #### 📫 Reach me
 
 [![LinkedIn](https://img.shields.io/badge/-arpit--satnalika-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/arpit-satnalika)
-[![Email](https://img.shields.io/badge/-arpit__satnalika@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:arpit_satnalika@gmail.com)
+[![Email](https://img.shields.io/badge/-arpit.satnalika@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:arpit.satnalika@gmail.com)
