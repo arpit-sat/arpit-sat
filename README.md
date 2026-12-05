@@ -1,33 +1,21 @@
-<div align="center">
+# Arpit Satnalika
 
-<a href="https://github.com/arpit-sat">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&height=45&lines=Hey+there+%F0%9F%91%8B+I'm+Arpit;I+build+things+that+scale." alt="Typing SVG" />
-</a>
+I’m a Member of Technical Staff at Salesforce. I build applied AI features and distributed backend systems.
 
-</div>
+At Salesforce, I build content generation features for Agentforce Content Agent (ACA) in Marketing Cloud Next. I also built an LLM-powered policy authoring system with output validation and fallback logic that cut manual authoring effort by 40%+. I received the Salesforce T&P All-Star Award in 2026.
 
-I'm a **Software Engineer** who loves building high-scale distributed systems and making AI actually work in production. Currently at **Salesforce** as a Member of Technical Staff, where I'm building LLM-powered policy engines with validation guardrails that handle non-deterministic AI outputs reliably.
+Previously, I scaled backup and restore microservices for 1,000+ enterprise customers at Druva and built backend voice services for a platform serving 20 million daily active users at Exotel.
 
-Previously, I've built enterprise backup microservices at **Druva** (1000+ clients) and mission-critical voice infrastructure at **Exotel** serving **20M+ daily active users**.
+## Selected repositories
 
-#### 🔭 What I'm working on
+- [System Design Notes](https://github.com/arpit-sat/system-design-notes) covers LLM integration, caching, API design, and database performance.
+- [Cloud Resume Challenge](https://github.com/arpit-sat/cloudresumechallenge) is a serverless portfolio built with AWS Lambda, API Gateway, DynamoDB, S3, and CloudFront.
+- [Data Structures and Algorithms](https://github.com/arpit-sat/Data-Structures-and-Algorithms) contains Java and C++ solutions to 170+ LeetCode problems.
 
-- **AI Policy Authoring** — End-to-end LLM system that automates policy creation with multi-layer validation, reducing manual effort by 40%+
-- **System Design Notes** — Curated notes from building distributed systems at scale → [system-design-notes](https://github.com/arpit-sat/system-design-notes)
-- **DSA Practice** — 170+ LeetCode problems solved with optimized approaches → [Data-Structures-and-Algorithms](https://github.com/arpit-sat/Data-Structures-and-Algorithms)
+## Technical focus
 
-#### 🛠 Tech I work with
+- **Applied AI** · Agentforce, LLM integration, structured outputs, validation, and fallback handling
+- **Backend** · Java, Python, TypeScript, Node.js, REST APIs, and microservices
+- **Data and infrastructure** · PostgreSQL, Redis, Kafka, AWS, and Docker
 
-`Java` `Golang` `Python` `PostgreSQL` `AWS` `Docker` `Redis` `Kafka` `Microservices` `LLM/AI Systems`
-
-#### 📊 Some numbers
-
-- **20M+ DAU** voice backend systems
-- **99.9%** service reliability on core APIs
-- **40%+** effort reduction via AI-powered automation
-- **35%** production incident reduction through architecture stabilization
-
-#### 📫 Reach me
-
-[![LinkedIn](https://img.shields.io/badge/-arpit--satnalika-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/arpit-satnalika)
-[![Email](https://img.shields.io/badge/-arpit.satnalika@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:arpit.satnalika@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/arpit-satnalika/) · [Email](mailto:arpit.satnalika@gmail.com)
