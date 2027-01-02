@@ -12,17 +12,17 @@ I build production LLM-powered features and high-volume backend services. My foc
 
 ## Applied AI portfolio
 
-Original AI-assisted, reproducible reference projects with synthetic or offline examples; separate from my professional work and not claims of production deployments.
+Original AI-assisted, production-oriented reference implementations using synthetic or offline examples; separate from my professional work and not claims of production deployments.
 
 | Project | Engineering focus |
 | --- | --- |
-| [Agent Eval Kit](https://github.com/arpit-sat/agent-eval-kit) | Deterministic evaluation of structured outputs, tool contracts, action order and agent regressions. |
-| [Durable Agent Runner](https://github.com/arpit-sat/durable-agent-runner) | SQLite-backed execution journal, approval gates, idempotency, retries and crash recovery. |
-| [RAG Citation Audit](https://github.com/arpit-sat/rag-citation-audit) | Citation integrity, source spans, retrieval provenance and claim coverage checks. |
+| [Agent Eval Kit](https://github.com/arpit-sat/agent-eval-kit) | Versioned contracts, bounded input, tool/structured-output regression gates, deterministic and privacy-aware reports. |
+| [Durable Agent Runner](https://github.com/arpit-sat/durable-agent-runner) | SQLite WAL, fenced worker attempts, durable backoff, transactional migration, approval gates and audit/health tooling. |
+| [RAG Citation Audit](https://github.com/arpit-sat/rag-citation-audit) | Disk-backed provenance indexing, SHA-256 source snapshot pinning, streaming input and resource budgets. |
 | [LLM Gateway Lab](https://github.com/arpit-sat/llm-gateway-lab) | Multi-tenant inference routing, rate limits, isolation, caching and circuit breakers. |
 | [Incident AI](https://github.com/arpit-sat/incident-ai) | Tenant-scoped retrieval, structured output validation and conservative fallback. |
 
-The three new toolkits include MIT licenses, Python CLIs, tests, usage examples, contribution guidance and CI workflows.
+The first three toolkits are at **v0.2.0** with 64 automated tests, including failure scenarios, concurrency and bounded scale checks. All three GitHub Actions CI workflows passed. Each has an MIT license, documented CLI, examples, contribution guidance and operational limitations.
 
 ## Technical focus
 
